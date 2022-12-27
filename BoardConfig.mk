@@ -35,6 +35,9 @@ BOARD_MKBOOTIMG_ARGS += --header_version $(BOARD_BOOT_HEADER_VERSION)
 # Bootloader versions
 TARGET_BOARD_INFO_FILE := device/google/sphynx/board-info.txt
 
+# Verified Boot
+BOARD_AVB_ENABLE := false
+
 # Charger
 WITH_LINEAGE_CHARGER := false
 
