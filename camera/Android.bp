@@ -23,3 +23,10 @@ prebuilt_etc {
     sub_dir: "nvcam",
     vendor: true,
 }
+
+prebuilt_etc {
+    name: "A44_front_4BF215T1.isp",
+    src: "A44_front_4BF215T1.isp",
+    sub_dir: "nvcam",
+    vendor: true,
+}
