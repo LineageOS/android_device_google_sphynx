@@ -86,6 +86,7 @@ $(call soong_config_set,brcm_libbt,custom_bt_config,//device/google/sphynx:vnd_s
 
 # Camera
 PRODUCT_PACKAGES += \
+    A44_rear_4BA808P1.isp \
     camera.dragon
 
 # GMS

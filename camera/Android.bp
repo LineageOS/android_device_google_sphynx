@@ -16,3 +16,10 @@ cc_library_shared {
     ],
     cflags: ["-Wall", "-Werror"],
 }
+
+prebuilt_etc {
+    name: "A44_rear_4BA808P1.isp",
+    src: "A44_rear_4BA808P1.isp",
+    sub_dir: "nvcam",
+    vendor: true,
+}
