@@ -44,6 +44,14 @@ on post-fs-data
     chown system system /sys/class/backlight/lp8557-backlight/brightness
     write /sys/power/wake_lock dragon-staywake
 
+    # Camera tuning, looked up by module badge
+    mkdir /data/vendor/nvcam 0700 cameraserver camera
+    mkdir /data/vendor/nvcam/settings 0755 cameraserver camera
+    copy /vendor/etc/nvcam/A44_front_4BF215T1.isp /data/vendor/nvcam/settings/A44_front_4BF215T1.isp
+    copy /vendor/etc/nvcam/A44_rear_4BA808P1.isp /data/vendor/nvcam/settings/A44_rear_4BA808P1.isp
+    chmod 0644 /data/vendor/nvcam/settings/A44_front_4BF215T1.isp
+    chmod 0644 /data/vendor/nvcam/settings/A44_rear_4BA808P1.isp
+
 on boot
     # Lightbar
     chown system system /sys/class/chromeos/cros_ec/lightbar/sequence
