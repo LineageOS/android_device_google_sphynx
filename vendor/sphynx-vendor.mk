@@ -33,3 +33,7 @@ PRODUCT_COPY_FILES += \
 PRODUCT_COPY_FILES += \
     $(OPM8_BPMP_PATH)/bpmp.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/tegra21x/bpmp-lite.bin \
     $(OPM8_BPMP_PATH)/bpmp.bin:recovery/root/lib/firmware/tegra21x/bpmp-lite.bin
+
+# Device specific LP0 warm boot code
+PRODUCT_COPY_FILES += \
+    $(OPM8_BPMP_PATH)/tegra_lp0_resume.fw:$(TARGET_COPY_OUT_VENDOR)/firmware/nvidia/tegra210/tegra_lp0_resume.fw
