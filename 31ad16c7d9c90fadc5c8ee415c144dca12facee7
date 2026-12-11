@@ -16,6 +16,24 @@
       "message": "@adnanoudeh68@gmail.com BTW if you\u0027re looking for things to do on Sphynx, if you get camera working + SELinux enforcing, it can actually ship builds... Just a thought ;p",
       "revId": "31ad16c7d9c90fadc5c8ee415c144dca12facee7",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "08324764_ee8acf8b",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 16185
+      },
+      "writtenOn": "2026-12-11T05:53:49Z",
+      "side": 1,
+      "message": "Update: The audio SELinux issue solved itself lol - so its just camera.",
+      "parentUuid": "84bf4fd6_1483c9a4",
+      "revId": "31ad16c7d9c90fadc5c8ee415c144dca12facee7",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ],
   "submitRequirementResults": [
