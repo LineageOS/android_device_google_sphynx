@@ -84,6 +84,10 @@ TARGET_SCREEN_WIDTH  := 2560
 $(call soong_config_set,brcm_libbt,bdroid_buildcfg_include_dir,device/google/sphynx/comms)
 $(call soong_config_set,brcm_libbt,custom_bt_config,//device/google/sphynx:vnd_sphynx.txt)
 
+# Camera
+PRODUCT_PACKAGES += \
+    camera.dragon
+
 # GMS
 WITH_GMS_COMMS_SUITE := false
 
