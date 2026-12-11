@@ -85,6 +85,8 @@ $(call soong_config_set,brcm_libbt,bdroid_buildcfg_include_dir,device/google/sph
 $(call soong_config_set,brcm_libbt,custom_bt_config,//device/google/sphynx:vnd_sphynx.txt)
 
 # Camera
+$(call soong_config_set,camera,skip_hidl_jpeg_blob_unlock,true)
+
 PRODUCT_PACKAGES += \
     A44_front_4BF215T1.isp \
     A44_rear_4BA808P1.isp \
