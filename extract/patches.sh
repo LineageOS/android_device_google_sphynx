@@ -21,4 +21,12 @@ function patch_smaug_nvram() {
   echo "";
 }
 
+# The Shield R HAL inlines the Android 11 android::Fence layout.
+function patch_smaug_camera() {
+  "${PATCHELF}" --replace-needed libui.so libui-v30.so \
+    --set-soname camera.tegra.sphynx.so \
+    "${LINEAGE_ROOT}/vendor/google/sphynx/rel-shield-r/camera/lib64/hw/camera.tegra.sphynx.so"
+}
+
 patch_smaug_nvram;
+patch_smaug_camera || exit 1;
