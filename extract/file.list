@@ -1,6 +1,4 @@
 stock-ryu	system/etc/wifi/bcmdhd.cal			bcm/bcm4354/
 stock-t210	vendor/firmware/bcmdhd_clm_foster.blob		bcm/bcm4354/foster.clm_blob
 
-stock-t210	vendor/lib64/hw/camera.tegra.so			camera/lib64/hw/camera.tegra.sphynx.so
-
 stock-ryu	vendor/firmware/nvidia/tegra210/bpmp.bin	firmware/
