@@ -88,6 +88,24 @@
       "parentUuid": "43ac0323_5b872731",
       "revId": "03cfbb5f071c0514f8d74a6018b7dbd4f2d0a49b",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "d0559f8e_fa0074fb",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 38824
+      },
+      "writtenOn": "2026-12-30T10:02:55Z",
+      "side": 1,
+      "message": "https://review.lineageos.org/c/LineageOS/android_device_google_sphynx/+/525213\nhttps://review.lineageos.org/c/LineageOS/android_device_nvidia_tegra-common/+/525214",
+      "parentUuid": "36b06f73_e5e09ed9",
+      "revId": "03cfbb5f071c0514f8d74a6018b7dbd4f2d0a49b",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ],
   "submitRequirementResults": [
