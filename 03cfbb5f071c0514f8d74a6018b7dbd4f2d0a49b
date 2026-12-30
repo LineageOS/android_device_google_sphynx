@@ -70,6 +70,24 @@
       "parentUuid": "ce3e9c2e_9739e0b5",
       "revId": "03cfbb5f071c0514f8d74a6018b7dbd4f2d0a49b",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "36b06f73_e5e09ed9",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 38824
+      },
+      "writtenOn": "2026-12-30T10:01:32Z",
+      "side": 1,
+      "message": "Just applying it to the common scripts, fix is still needed. I uploaded the revert and the common fix",
+      "parentUuid": "43ac0323_5b872731",
+      "revId": "03cfbb5f071c0514f8d74a6018b7dbd4f2d0a49b",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ],
   "submitRequirementResults": [
